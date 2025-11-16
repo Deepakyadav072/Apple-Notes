@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Meeting Notes",
+    "description": "Discussion about project milestones and next sprint planning.",
+    "category": "Work",
+    "createdAt": "2025-01-12T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Grocery List",
+    "description": "Milk, eggs, bread, coffee, fruits, veggies.",
+    "category": "Personal",
+    "createdAt": "2025-02-05T17:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "App Idea",
+    "description": "A minimal notes app with categories, local storage, and responsive UI.",
+    "category": "Ideas",
+    "createdAt": "2025-03-10T11:15:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Meeting Notes",
+    "description": "Follow-up meeting with design team about UX tweaks.",
+    "category": "Work",
+    "createdAt": "2025-03-15T14:00:00Z"
+  }
+]
